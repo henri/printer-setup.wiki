@@ -1,4 +1,4 @@
-`#!/usr/bin/env bash
+<pre>#!/usr/bin/env bash
 #
 # Generate the packages and images
 # This script is part of PrinterSetup
@@ -43,5 +43,4 @@ if [ $exit_value != 0 ] ; then
 	echo ""
 	exit -1
 fi
-
-`
+</pre>
