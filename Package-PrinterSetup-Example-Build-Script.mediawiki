@@ -13,6 +13,7 @@ exit_value=0
 # Options to pass via environment varibles
 export overwrite_existing_packages="NO"
 export overwrite_existing_images="NO"
+use_psf_or_plf_as_package_identifier="NO"
 
 # Name of PrinterSetup directory - assuming it shares the same parent directory as this script.
 # printer_setup_direcory_name="printer-setup"
